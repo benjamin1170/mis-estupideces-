@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- CONFIGURACIÓN BÁSICA DEL DOCUMENTO -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empresa Profesional</title>
+
+  <!-- TAILWIND CSS (ESTILOS) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- ================= NAVBAR / MENÚ ================= -->
+  <header class="bg-white shadow">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold">MiEmpresa</h1>
+      <nav class="space-x-6">
+        <a href="#" class="hover:text-blue-600">Inicio</a>
+        <a href="#servicios" class="hover:text-blue-600">Servicios</a>
+        <a href="#nosotros" class="hover:text-blue-600">Nosotros</a>
+        <a href="#contacto" class="hover:text-blue-600">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO / PORTADA ================= -->
+  <section class="bg-blue-600 text-white py-20">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-4">Soluciones Profesionales</h2>
+      <p class="text-lg mb-6">Desarrollamos tecnología moderna para tu negocio</p>
+      <button class="bg-white text-blue-600 px-6 py-3 rounded-xl font-semibold">Comenzar</button>
+    </div>
+  </section>
+
+  <!-- ================= SECCIÓN SERVICIOS ================= -->
+  <section id="servicios" class="py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-2xl font-bold mb-10 text-center">Servicios</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- SERVICIO 1 -->
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h4 class="font-bold text-lg mb-2">Desarrollo Web</h4>
+          <p>Creación de aplicaciones modernas con tecnologías actuales.</p>
+        </div>
+
+        <!-- SERVICIO 2 -->
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h4 class="font-bold text-lg mb-2">Apps Móviles</h4>
+          <p>Diseño de aplicaciones para Android e iOS.</p>
+        </div>
+
+        <!-- SERVICIO 3 -->
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h4 class="font-bold text-lg mb-2">Consultoría IT</h4>
+          <p>Optimización de sistemas y arquitectura tecnológica.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECCIÓN NOSOTROS ================= -->
+  <section id="nosotros" class="bg-gray-200 py-16">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h3 class="text-2xl font-bold mb-4">Sobre Nosotros</h3>
+      <p>Somos un equipo especializado en soluciones tecnológicas escalables y eficientes.</p>
+    </div>
+  </section>
+
+  <!-- ================= SECCIÓN CONTACTO ================= -->
+  <section id="contacto" class="py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-2xl font-bold mb-8 text-center">Contacto</h3>
+
+      <!-- FORMULARIO -->
+      <form class="max-w-xl mx-auto bg-white p-8 rounded-2xl shadow space-y-4">
+        <input type="text" placeholder="Nombre" class="w-full border p-3 rounded-lg">
+        <input type="email" placeholder="Correo" class="w-full border p-3 rounded-lg">
+        <textarea placeholder="Mensaje" class="w-full border p-3 rounded-lg"></textarea>
+        <button class="bg-blue-600 text-white px-6 py-3 rounded-xl w-full">Enviar</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ================= SECCIÓN CÓDIGO SECRETO ================= -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h3 class="text-2xl font-bold mb-6">Acceso con Código</h3>
+      <p class="mb-4">Ingresa el código para desbloquear contenido especial</p>
+
+      <!-- INPUT DEL CÓDIGO -->
+      <input id="codigoInput" type="text" placeholder="Ingresa el código" class="border p-3 rounded-lg mb-4 w-64">
+      <br>
+
+      <!-- BOTÓN VERIFICAR -->
+      <button onclick="verificarCodigo()" class="bg-blue-600 text-white px-6 py-3 rounded-xl">Verificar</button>
+
+      <!-- IMAGEN OCULTA (SE MUESTRA SI EL CÓDIGO ES CORRECTO) -->
+      <div id="imagenSecreta" class="mt-6 hidden">
+        <img src="https://via.placeholder.com/400" alt="Imagen secreta" class="mx-auto rounded-2xl shadow">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-gray-900 text-white text-center py-6">
+    <p>© 2026 MiEmpresa - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- ================= SCRIPT (LÓGICA JS) ================= -->
+  <script>
+    function verificarCodigo() {
+      const codigoCorrecto = "1234"; // CAMBIA ESTE CÓDIGO
+      const input = document.getElementById("codigoInput").value;
+      const imagen = document.getElementById("imagenSecreta");
+
+      if (input === codigoCorrecto) {
+        imagen.classList.remove("hidden");
+      } else {
+        alert("Código incorrecto");
+      }
+    }
+  </script>
+
+</body>
+</html>
